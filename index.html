@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+
+  <head>
+
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width" />
+
+    <title>Form a Story</title>
+	
+	<link rel="icon" type="image/x-icon" href="favicon.png" />
+	<link rel="stylesheet" href="reset.css" />
+	<link rel="stylesheet" href="style.css" />
+    
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" />
+  
+								<!--[if gte mso 9]><xml>
+								<mso:CustomDocumentProperties>
+								<mso:Attachment msdt:dt="string">1</mso:Attachment>
+								<mso:Template msdt:dt="string">0</mso:Template>
+								</mso:CustomDocumentProperties>
+								</xml><![endif]-->
+</head>
+  
+  
+  
+  <body>
+  
+  
+    <section id="top">
+      <img src = "Form-A-Story.PNG" alt="Form A Story Logo" />
+    </section>
+
+
+
+    <section id="main">
+      <h1>Complete the Form -<br> Complete the Story!</h1>
+      <hr />
+      <div class="navbar">
+        <p>
+          <span><a href="#form-1">form 1</a></span>
+          <span><a href="#form-2">form 2</a></span>
+          <span><a href="#form-3">form 3</a></span>
+        </p>
+      </div>
+
+      <!--Add your form below:-->
+      <form action="story.html" method="GET" id="form-1">
+        <!-- add labels lmao -->
+        <textarea rows="3" placeholder="3 animals&#10;(separate&#10;lines)" name="animal" id="animal" required></textarea>
+        <input type="text" id="quote" placeholder="quote" name="quote" required>
+        <input type="text" id="verb-1" placeholder="verb-1" name="verb-1" required>
+        <input type="number" id="num-1" placeholder="num-1" name="num-1" required>
+        <input type="text" id="adj-1" placeholder="adj-1" name="adj-1" required>
+        <textarea id="message" name="message" placeholder="message" required></textarea>
+
+        <select id="speed" name="speed" required>
+          <option>slower</option>
+          <option>faster</option>
+        </select>
+
+        <label><input type="radio" id="yes-radio" name="answer" value="Yes" checked>Yes</label>
+        <label><input type="radio" id="no-radio" name="answer" value="No">No</label>
+
+        <input type="submit">
+      </form>
+    </section>
+	
+	
+	
+  </body>
+</html>
+
+
+<th>9:10 AM</td>
