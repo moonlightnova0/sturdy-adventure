@@ -91,4 +91,27 @@ a:target {
   align-content: center;
 }
 
+table {
+    margin-top: 13px;
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-family: "Oswald";
+    color: white;
+}
 
+th, td {
+    border: 2px solid rgb(216, 216, 216);
+    text-align: center;
+    height: 32px;
+    background-color: #4b2d07;
+}
+
+
+thead {
+    font-weight: bolder;
+}
+
+tfoot {
+    font-style: italic;
+}

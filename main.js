@@ -29,6 +29,7 @@ const animals = words.get('animal');
 
 let animalList = [];
 let lastIndex = 0;
+// converts the animals input into a list (split by \n)
 for (let i = 0; i < animals.length; i++) {
   let char = animals[i];
   if (char == '\n') {
