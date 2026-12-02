@@ -73,7 +73,7 @@ form:target {
   display: block;
 }
 
-span {
+a {
   padding: 10px;
   box-sizing: border-box;
   border: 2px solid brown;
