@@ -25,18 +25,36 @@
 
     
 <body>
+    <!-- header: navbar (not fixed, for now) -->
     <header>
-      <!-- todo -->
+        <nav>
+            <ul class="navbar">
+                <li>item</li>
+                <li>item</li>
+                <li>item</li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="top">
+
+
+
+    <!-- top banner: image and title -->
+    <section id="top-section">
         <img src = "Form-A-Story.PNG" alt="Form A Story Logo" />
+        <div class="title-container">
+            <h1>title TBD</h1>
+            <p class="subtitle"><i>subtitle here</i></p>
+        </div>
     </section>
+
+
+
 
 
     <main>
         <section id="main">
-            <h1>Complete the Form -<br> Complete the Story!</h1>
+            <h2>Complete the Form -<br /> Complete the Story!</h2>
             <hr />
             <div class="navbar">
                 <p>
@@ -101,50 +119,108 @@
         </section>
     </main>
 
+
+
+
     <section id="extra-info">
-        <h2>Some examples of words to put:</h2>
+        <section id="words-section">
+            <h2>Some examples of words to put:</h2>
 
-        <table>
-            <thead>
+            <table>
+                <thead>
+                    <tr>
+                        <th>word type</th>
+                        <td colspan="2">noun</td>
+                        <td colspan="2">adjective</td>
+                        <td colspan="2">verb</td>
+                    </tr>
+                </thead>
                 <tr>
-                    <th>word type</th>
-                    <td colspan="2">noun</td>
-                    <td colspan="2">adjective</td>
-                    <td colspan="2">verb</td>
-                </tr>
-            </thead>
-            <tr>
-                    <th rowspan="3">examples</th>
-                    <td>teacher</td>
-                    <td>doctor</td>
-                    <td>quick</td>
-                    <td>sneaky</td>
-                    <td>try(ing)</td>
-                    <td>help(ing)</td>
-                </tr>
-                <tr>
-                    <td>child</td>
-                    <td>Bob</td>
-                    <td>pretty</td>
-                    <td>round</td>
-                    <td>speak(ing)</td>
-                    <td>hit(ting)</td>
-                </tr>
-                <tr>
-                    <td>road</td>
-                    <td>cow</td>
-                    <td>blue</td>
-                    <td>insane</td>
-                    <td>play(ing)</td>
-                    <td>run(ning)</td>
-                </tr>
-            <tfoot>
-                <td colspan="7">test</td>
-            </tfoot>
-        </table>
+                        <th rowspan="3">examples</th>
+                        <td>teacher</td>
+                        <td>doctor</td>
+                        <td>quick</td>
+                        <td>sneaky</td>
+                        <td>try(ing)</td>
+                        <td>help(ing)</td>
+                    </tr>
+                    <tr>
+                        <td>child</td>
+                        <td>Bob</td>
+                        <td>pretty</td>
+                        <td>round</td>
+                        <td>speak(ing)</td>
+                        <td>hit(ting)</td>
+                    </tr>
+                    <tr>
+                        <td>road</td>
+                        <td>cow</td>
+                        <td>blue</td>
+                        <td>insane</td>
+                        <td>play(ing)</td>
+                        <td>run(ning)</td>
+                    </tr>
+                <tfoot>
+                    <td colspan="7">test</td>
+                </tfoot>
+            </table>
+        </section>
 
-        <h2>FAQ</h2>
+        <section id="faq-section">
+            <h2>FAQ</h2>
+
+            <div class="faq-container">
+                <details>
+                    <summary>How do I use this?</summary>
+                    <ol>
+                        <li>click on one of the navigation buttons</li>
+                        <li>fill out all the fields as necessary</li>
+                        <li>click submit!</li>
+                    </ol>
+                </details>
+                <details>
+                    <summary>question</summary>
+                    <p>answer</p>
+                </details>
+                <details>
+                    <summary>question</summary>
+                    <p>answer</p>
+                </details>
+                <details>
+                    <summary>question</summary>
+                    <p>answer</p>
+                </details>
+            </div>
+        </section>
     </section>
 
+
+
+
+
+    <footer>
+        <address>
+            <b>Handsworth Secondary School</b><br />
+            1033 Handsworth Road<br />
+            North Vancouver<br />
+            BC, V7R 2A7<br />
+            Phone: <a href="tel:+16049033600">604.903.3600</a><br />
+            Email: <a href="mailto:handsworth@sd44.ca">handsworth@sd44.ca</a>
+        </address>
+
+        <nav class="sitemap">
+            <p class="sitemap-title"><b><u>Sitemap</u></b></p>
+            <ul>
+                <li><a href="#main-section">Schedule</a></li>
+                <li><a href="#faq-section">FAQ</a></li>
+                <li><a href="#format-section">Format</a></li>
+                <li><a href="#contact-section">Contact</a></li>
+                <li><a href="#signup-form">Sign Up</a></li>
+            </ul>
+        </nav>
+
+        <p style="font-size: 0.9em;">©No Copyright ● <a href="https://www.youtube.com/watch?v=Yb6dZ1IFlKc" style="color: #e2e2e2">Terms</a></p>
+
+    </footer>
 </body>
 </html>

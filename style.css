@@ -3,6 +3,23 @@ body {
   font-family: "Open Sans", Arial;
 }
 
+.navbar {
+    list-style-type: none;
+    display: flex;        
+    flex-direction: row;   
+    align-items: center;  
+    list-style: none;      
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.4em;
+}
+
+.navbar li {
+    float: left;
+    padding: 15px;
+    height: 100%;
+}
 
 form {
   line-height: 27px;
@@ -40,19 +57,27 @@ input[type="radio"] {
   padding: 0 3%;
 }
 
-
-#top {
+#top-section {
   background-color: rgb(255, 255, 255);
   margin: 2% 10%;
   border-radius: 15px;
+  display: flex;
+  justify-content: center;
 }
 
+.title-container {
+  place-content: end;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 
-#top img {
+/* 
+#top-section img {
   display: block;
   width: 35%;
   margin: 0 auto;
-}
+} */
 
 
 .italics {
@@ -114,4 +139,19 @@ thead {
 
 tfoot {
     font-style: italic;
+}
+
+.faq-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
+  column-gap: 16px; /* Space between columns */
+}
+
+details {
+  padding: 16px 0;
+  border-bottom: 1px solid #ccc; /* line between rows */
+}
+
+footer {
+  display: flex;
 }
