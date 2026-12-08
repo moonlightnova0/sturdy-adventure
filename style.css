@@ -1,9 +1,9 @@
 :root {
-  --background-color: #476A6F;
-  --section-color: #7EB09B;
-  --main-color: #ECBEB4;
-  --table-bg: #C5C9A4;
-  --footer-color: #519E8A;
+  --background-color: #23395B;
+  --section-color: #406E8E;
+  --main-color: #CBF7ED;
+  --layer-2-color: #8EA8C3;
+  --footer-color: #161925;
 }
 
 body {
@@ -31,6 +31,15 @@ body {
     height: 100%;
 }
 
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #b3b3b3;
+}
+
 h1, .subtitle {
   margin: 0;
 }
@@ -47,14 +56,12 @@ h2 {
 /* sections */
 
 section {
-  /* #4a4e69 */
   background-color: var(--section-color);
   margin: 2% 10%;
   border-radius: 15px;
 }
 
 #main {
-  /* background-color: #FECEE9; */
   background-color: var(--main-color);
   text-align: center;
   height: 80vh;
@@ -93,10 +100,12 @@ section {
 .form-selector a {
   padding: 10px;
   box-sizing: border-box;
-  border: 2px solid brown;
+  border: 2px solid var(--background-color);
   border-radius: 5px;
-  background-color: #e6a756;
+  background-color: var(--layer-2-color);
   color: white;
+  text-decoration: none;
+  font-family: "Roboto";
 }
 
 .form-selector {
@@ -134,6 +143,33 @@ form:target {
   display: block;
 }
 
+input[type="text"], input[type="number"], textarea, select {
+  background-color: var(--layer-2-color);
+  border-color: var(--background-color);
+  font-family: "Roboto";
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--footer-color);
+  opacity: 1;
+  font-style: italic;
+}
+
+input[type="submit"] {
+  background-color: var(--background-color);
+  border: none;
+  color: white;
+  border-radius: 6px;
+  padding: 9px 15px;
+  font-weight: bold;
+  font-size: 1.3em;
+  font-family: "Roboto";
+}
+
+input[type="submit"]:hover {
+  cursor: pointer;
+}
 
 /* table */
 
@@ -150,7 +186,7 @@ th, td {
     border: 2px solid #22223b;
     text-align: center;
     height: 32px;
-    background-color: var(--table-bg); 
+    background-color: var(--layer-2-color); 
     /* #A7BBEC */
 }
 
@@ -176,6 +212,11 @@ details {
   border-bottom: 1px solid #ccc; /* line between rows */
 }
 
+#extra-info {
+  padding-top: 7px;
+  padding-bottom: 15px;
+}
+
 /* footer */
 
 footer {
@@ -185,4 +226,8 @@ footer {
   background-color: var(--footer-color);
   margin-top: 50px;
   padding: 5px;
+}
+
+footer a {
+  color: white;
 }
