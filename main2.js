@@ -50,17 +50,17 @@ if (animalList.length != 3) {
 }
 
 // The string containing HTML and text which will populate the story.html page
-const story = `<p>A <span class="word" title="id: animal-1">${animalList[0]}</span> was making fun of the <span class="word" title="id: animal-2">${animalList[1]}</span> one day for being so slow.</p>
+const story = `After following the map for hours, <span class="word" title="id: person-name">${personName}</span> and their friend finally arrived at the secret location.</p>
 
-<p>"Do you ever get anywhere?" he asked with a mocking laugh.</p>
+<p>There, underneath a giant <span class="word" title="id: person-name">${color}</span> tree, sat an enormous treasure chest!</p>
 
-<p>"<span class="word" title="id: answer">${answer}</span>," replied the <span class="word" title="id: animal-2">${animalList[1]}</span>, "${conjunction} I get there <span class="word" title="id: speed">${speed}</span> than you think. I'll run you a race and prove it."</p>
+<p>But there was one problem: a very <span class="word" title="id: person-name">${adjective}</span> monster was guarding it.</p>
 
-<p>The <span class="word" title="id: animal-1">${animalList[0]}</span> was much <span class="word" title="id: adj-1">${adj1}</span> at the idea of running a race with the <span class="word" title="id: animal-2">${animalList[1]}</span>, but for the fun of the thing he agreed. So the <span class="word" title="id: animal-3">${animalList[2]}</span>, who had consented to act as judge, marked the distance yelled, "<span class="word" title="id: quote">${quote}</span>".</p>
+<p>"Nobody can open this chest unless they make me <span class="word" title="id: person-name">${emotion}</span>!" growled the monster.</p>
 
-<p>The <span class="word" title="id: animal-1">${animalList[0]}</span> was soon far out of sight, and to make the <span class="word" title="id: animal-2">${animalList[1]}</span> feel very deeply how ridiculous it was for him to try a race with a <span class="word" title="id: animal-1">${animalList[0]}</span>, he went off the course to practice <span class="word" title="id: verb-1">${verb1}</span> for <span class="word" title="id: num-1">${num1}</span> hours until the <span class="word" title="id: animal-2">${animalList[1]}</span> should catch up.</p>
+<p>The friends thought carefully.</p>
 
-<p>The <span class="word" title="id: animal-2">${animalList[1]}</span> meanwhile kept going slowly but steadily, and, after a time, passed the place where the <span class="word" title="animal-1">${animalList[0]}</span> was <span class="word" title="id: verb-1">${verb1}</span>. The <span class="word" title="id: animal-1">${animalList[0]}</span> was so caught up in <span class="word" title="id: verb-1">${verb1}</span>; and when at last he did stop, the <span class="word" title="id: animal-2">${animalList[1]}</span> was near the goal. The <span class="word" title="id: animal-1">${animalList[0]}</span> now ran his swiftest, but he could not overtake the <span class="word" title="id: animal-2">${animalList[1]}</span> in time.</p>`;
+<p>Then <span class="word" title="id: person-name">${personName}</span> pulled out a <span class="word" title="id: person-name">${object}</span> and decided to <span class="word" title="id: person-name">${verb}</span> with their <span class="word" title="id: person-name">${body-part}</span>.</p>`;
 
 // Grabbing the title element
 const title = document.getElementById('title');
@@ -76,3 +76,39 @@ storyEl.innerHTML = story;
 const moralMessage = document.getElementById('moral-message');
 // Populating the moral-message element with text
 moralMessage.innerHTML = `<span class="italics" title="id: message">"${message}"</span>`;
+
+
+
+
+
+
+
+// "Nobody can open this chest unless they make me <span class="word" title="id: person-name">${emotion}</span>!" growled the monster.
+
+// The friends thought carefully.
+
+// Then <span class="word" title="id: person-name">${personName}</span> pulled out a <span class="word" title="id: person-name">${object}</span> and decided to <span class="word" title="id: person-name">${verb}</span> with their <span class="word" title="id: person-name">${body-part}</span>.
+
+// The monster burst out laughing!
+
+// It laughed so hard that it accidentally spilled <span class="word" title="id: person-name">${liquid}</span> all over the treasure chest.
+
+// CLICK!
+
+// The chest opened!
+
+// Inside, they found...
+
+// A lifetime supply of <span class="word" title="id: person-name">${food}</span>!
+
+// "All that work for THIS?!" shouted <span class="word" title="id: person-name">${personName}</span>.
+
+// But then they noticed a tiny note at the bottom of the chest.
+
+// It read:
+
+// "Congratulations! You have found the REAL treasure: friendship, adventure, and a lifetime supply of snacks!"
+
+// And so, the two friends returned home as heroes... and immediately started planning their next adventure.
+
+// THE END!

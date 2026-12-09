@@ -10,26 +10,43 @@ function cleanAndCap (str){
 
 // Assigning the variables with values used in the story
 const personName = cleanAndCap(words.get('person-name'));
-const secondAnimal = cleanAndCap(words.get('animal-2'));
-
-const answer = cleanAndCap(words.get('answer'));
-const conjunction = answer === 'Yes' ? 'and' : 'but';
+const adjective1 = cleanAndCap(words.get('adj-1'));
+const animal = cleanAndCap(words.get('animal'));
+const place = cleanAndCap(words.get('place'));
+const food = cleanAndCap(words.get('food'));
+const verb = cleanAndCap(words.get('verb'));
+const sillyWord = cleanAndCap(words.get('silly-word'));
+const number = cleanAndCap(words.get('num-2'));
+const noun = cleanAndCap(words.get('noun-pl'));
+const color = cleanAndCap(words.get('color'));
+const emotion = cleanAndCap(words.get('emotion'));
+const bodyPart = cleanAndCap(words.get('body-part'));
+const adjective2 = cleanAndCap(words.get('adj-2'));
+const object = cleanAndCap(words.get('object'));
 
 // The string containing HTML and text which will populate the story.html page
-const story = `<p>Last night, my friend <span class="word" title="id: person-name">${personName}</span> and I decided to try the newest [Adjective] restaurant in [City or Town]. When we walked in, the host was wearing a [Color] [Article of Clothing] and juggling [Plural Noun].</p>
+const story = `One day, <span class="word" title="id: person-name">${personName}</span> and their best friend were walking through a(n) <span class="word" title="id: adj-1">${adjective1}</span> forest when they spotted a strange <span class="word" title="id: animal">${object}</span> sticking out of the ground.</p>
 
-<p>We were seated at a table right next to a [Adjective] [Animal]. Our waiter walked over, [Verb ending in -ed] loudly, and handed us menus written entirely in [Language].</p>
+<p>They dug it up and discovered an ancient treasure map!</p>
 
-<p>For an appetizer, we ordered the deep-fried [Food] covered in [Liquid]. It tasted like [Adjective] [Plural Noun], so we fed the rest to the [Animal] under the table.</p>
+<p>The map showed a secret location near <span class="word" title="id: person-name">${place}</span>, guarded by a giant <span class="word" title="id: person-name">${animal}</span>.</p>
 
-<p>For the main course, I ordered the chef’s special: [Number] pounds of [Adjective] [Meat or Vegetable] served on a giant [Noun]. When it arrived, it was still [Verb ending in -ing]!</p>
+<p>"Wow!" shouted <span class="word" title="id: person-name">${personName}</span>. "We have to find this treasure!"</p>
 
-<p>To make matters worse, when the bill came, it cost $[Number]! Instead of paying, we jumped out the [Noun], hopped onto our [Type of Vehicle], and drove away [Adverb]. We will definitely be leaving a [Number]-star review!</p>`
+<p>They packed some <span class="word" title="id: person-name">${food}</span>, grabbed their supplies, and started <span class="word" title="id: person-name">${verb}</span> toward the location.</p>
+
+<p>Suddenly, a mysterious voice shouted, "<span class="word" title="id: person-name">${sillyWord}</span>!"</p>
+
+<p>They turned around and saw a strange creature holding a sign that said:</p>
+
+<p>"To find the treasure, you must collect <span class="word" title="id: person-name">${number}</span> <span class="word" title="id: person-name">${noun}</span>!"</p>
+
+<p>The friends looked at each other. Their adventure had officially begun!</p>`
 
 // Grabbing the title element
 const title = document.getElementById('title');
 // Populating the title element with text
-title.innerHTML = `title here`;
+title.innerHTML = `The Mysterious Map`;
 
 // Grabbing the story element
 const storyEl = document.getElementById('story');
@@ -40,6 +57,21 @@ storyEl.innerHTML = story;
 const moralMessage = document.getElementById('moral-message');
 // Populating the moral-message element with text
 moralMessage.innerHTML = `<span class="italics" title="id: message">"${message}"</span>`;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
