@@ -18,10 +18,6 @@ const verb = cleanAndCap(words.get('verb'));
 const sillyWord = cleanAndCap(words.get('silly-word'));
 const number = cleanAndCap(words.get('num-2'));
 const noun = cleanAndCap(words.get('noun-pl'));
-const color = cleanAndCap(words.get('color'));
-const emotion = cleanAndCap(words.get('emotion'));
-const bodyPart = cleanAndCap(words.get('body-part'));
-const adjective2 = cleanAndCap(words.get('adj-2'));
 const object = cleanAndCap(words.get('object'));
 
 // The string containing HTML and text which will populate the story.html page
@@ -53,10 +49,6 @@ const storyEl = document.getElementById('story');
 // Populating the story element with the value of the story variable
 storyEl.innerHTML = story;
 
-// Grabbing the moral-message element
-const moralMessage = document.getElementById('moral-message');
-// Populating the moral-message element with text
-moralMessage.innerHTML = `<span class="italics" title="id: message">"${message}"</span>`;
 
 
 
