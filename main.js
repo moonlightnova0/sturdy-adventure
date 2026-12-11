@@ -10,7 +10,7 @@ function cleanAndCap (str){
 
 // Assigning the variables with values used in the story
 const personName = cleanAndCap(words.get('person-name'));
-const adjective1 = cleanAndCap(words.get('adj-1'));
+const adjective = cleanAndCap(words.get('adj-1'));
 const animal = cleanAndCap(words.get('animal'));
 const place = cleanAndCap(words.get('place'));
 const food = cleanAndCap(words.get('food'));
@@ -21,7 +21,7 @@ const noun = cleanAndCap(words.get('noun-pl'));
 const object = cleanAndCap(words.get('object'));
 
 // The string containing HTML and text which will populate the story.html page
-const story = `One day, <span class="word" title="id: person-name">${personName}</span> and their best friend were walking through a(n) <span class="word" title="id: adj-1">${adjective1}</span> forest when they spotted a strange <span class="word" title="id: animal">${object}</span> sticking out of the ground.</p>
+const story = `One day, <span class="word" title="id: person-name">${personName}</span> and their best friend were walking through a(n) <span class="word" title="id: adj-1">${adjective}</span> forest when they spotted a strange <span class="word" title="id: animal">${object}</span> sticking out of the ground.</p>
 
 <p>They dug it up and discovered an ancient treasure map!</p>
 

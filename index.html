@@ -30,9 +30,9 @@
     <header>
         <nav>
             <ul class="navbar">
-                <li><a href="">item</a></li>
-                <li><a href="">item</a></li>
-                <li><a href="">item</a></li>
+                <li><a href="#">home</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Yb6dZ1IFlKc">about</a></li>
+                <li><a href="https://www.youtube.com/watch?v=Yb6dZ1IFlKc">buy</a></li>
             </ul>
         </nav>
     </header>
@@ -82,7 +82,7 @@
                 <label for="food">Food</label>
                 <input type="text" id="food" placeholder="food" name="food" required><br />
 
-                <label for="verb">Adjective</label>
+                <label for="verb">Verb</label>
                 <input type="text" id="verb" placeholder="verb (-ing)" name="verb" required><br />
 
                 <label for="silly-word">Silly Word</label>
@@ -97,69 +97,54 @@
                 <label for="object">Object</label>
                 <input type="text" id="object" placeholder="object" name="object" required><br />
 
-                <label for="verb-1">Verb</label>
-                <input type="text" id="verb-1" placeholder="verb" name="verb-1" required><br />
-
-
-                <label><input type="radio" id="water-radio" name="liquid" value="water" checked>water</label>
-                <label><input type="radio" id="juice-radio" name="liquid" value="juice">juice</label>
-
                 <input type="submit">
             </form>
 
             <!-- story 2 -->
             <form action="story2.html" method="GET" id="form-2">
-                <label for="person-name">Name of Person</label>
-                <input type="text" id="person-name" placeholder="eg. John Smith" name="person-name" required><br />
+                <label for="person-name-2">Name of Person</label>
+                <input type="text" id="person-name-2" placeholder="eg. John Smith" name="person-name-2" required><br />
 
-                <label for="adj-1">Adjective</label>
-                <input type="text" id="adj-1" placeholder="adjective" name="adj-1" required><br />
-
-                <label for="animal">Animal</label>
-                <input type="text" id="animal" placeholder="animal" name="animal" required><br />
-
-                <label for="place">Place</label>
-                <input type="text" id="place" placeholder="place" name="place" required><br />
-
-                <label for="food">Food</label>
-                <input type="text" id="food" placeholder="food" name="food" required><br />
-
-                <label for="verb">Adjective</label>
-                <input type="text" id="verb" placeholder="verb (-ing)" name="verb" required><br />
-
-                <label for="num-2">Number</label>
-                <input type="text" id="num-2" value="14" name="num-2" required><br />
-
-                <label for="noun-pl">Noun</label>
-                <input type="text" id="noun-pl" placeholder="noun (pl)" name="noun-pl" required><br />
-
-                <label for="object">Object</label>
-                <input type="text" id="object" placeholder="object" name="object" required><br />
-
-                <label for="object">Object</label>
-                <input type="text" id="object" placeholder="object" name="object" required><br />
-
-                <!-- emotion dropdown -->
-                <select id="emotion" name="emotion" required>
-                    <option>happy</option>
-                    <option>sad</option>
-                    <option>worried</option>
-                    <option>excited</option>
-                </select>
-
-                <label for="verb-1">Verb</label>
-                <input type="text" id="verb-1" placeholder="verb" name="verb-1" required><br />
-
-                <!-- body part dropdown -->
-                <select id="body-part" name="body-part" required>
-                    <option>heart</option>
-                    <option>arm</option>
-                    <option>leg</option>
-                    <option>head</option>
-                </select>
-
-                <label for="adj-2">Verb</label>
+                <label for="adj-2">Adjective</label>
                 <input type="text" id="adj-2" placeholder="adjective" name="adj-2" required><br />
+
+                <label for="color">Colour</label>
+                <input type="color" id="color" placeholder="color" name="color" required><br />
+
+                <label for="food-2">Food</label>
+                <input type="text" id="food-2" placeholder="food" name="food-2" required><br />
+
+                <label for="object-2">Object</label>
+                <input type="text" id="object-2" placeholder="object-1" name="object-2" required><br />
+
+                <label for="verb-2">Verb</label>
+                <input type="text" id="verb-2" placeholder="verb (-ing)" name="verb-2" required><br />
+
+                <fieldset class="dropdown-container">
+                    <div>
+                        <!-- emotion dropdown -->
+                        <label for="emotion">Emotion</label><br />
+                        <select id="emotion" name="emotion" required>
+                            <option>happy</option>
+                            <option>sad</option>
+                            <option>worried</option>
+                            <option>excited</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <!-- body part dropdown -->
+                        <label for="body-part">Body Part</label><br />
+                        <select id="body-part" name="body-part" required>
+                            <option>head</option>
+                            <option>mouth</option>
+                            <option>arm</option>
+                            <option>leg</option>
+                            <option>head</option>
+                        </select>
+                    </div>
+
+                </fieldset>
 
                 <label><input type="radio" id="water-radio" name="liquid" value="water" checked>water</label>
                 <label><input type="radio" id="juice-radio" name="liquid" value="juice">juice</label>
@@ -262,16 +247,16 @@
                     </ol>
                 </details>
                 <details>
-                    <summary>question</summary>
-                    <p>answer</p>
+                    <summary>Are there winners and losers?</summary>
+                    <p>Classic Mad Libs has no points or winners—<em>it is just for laughs</em>. However, groups sometimes vote on the funniest story, and the card version (<i>Mad Libs: The Game</i> by Looney Labs) uses voting to award points up to three.</p>
                 </details>
                 <details>
-                    <summary>question</summary>
-                    <p>answer</p>
+                    <summary>Who created Mad Libs?</summary>
+                    <p>Leonard Stern and Roger Price invented the game in the <u>United States</u> in <strong>1953</strong>, with the first book published in <strong>1958</strong>.</p>
                 </details>
                 <details>
-                    <summary>question</summary>
-                    <p>answer</p>
+                    <summary>How do you make your own?</summary>
+                    <p>Take a short story, paragraph, or song lyrics, <b>erase select words</b> (leaving enough context so the plot still flows), and label each blank with its part of speech.</p>
                 </details>
             </div>
         </section>
@@ -279,16 +264,16 @@
         <section>
             <h2>More Details</h2>
 
-            <p></p>
+            <p><em><a href="https://madlibs.com/" target="_blank">Mad Libs</a></em> is a classic fill-in-the-blank word game where players pick words by part of speech—like nouns, verbs, and adjectives—without seeing the story first, then read the silly result out loud. Created in 1953 by Leonard Stern and Roger Price, it has grown from books into <strong>apps</strong>, <strong>party games</strong>, and <strong>themed editions</strong>.</p>
             
             <div class="images">
                 <figure>
-                    <img>
-                    <figcaption><u>here</u></figcaption>
+                    <img src="madlib-cover.jpg" alt="cover of a madlib book">
+                    <figcaption><u><i>the original madlib book</i></u></figcaption>
                 </figure>
                 <figure>
-                    <img>
-                    <figcaption><u>here</u></figcaption>
+                    <img src="madlib-logo.png" alt="blue/purple madlib logo" width="400">
+                    <figcaption><u><i>the madlib logo</i></u></figcaption>
                 </figure>
             </div>
         </section>
@@ -311,11 +296,9 @@
         <nav class="sitemap">
             <p class="sitemap-title"><b><u>Sitemap</u></b></p>
             <ul>
-                <li><a href="#main-section">Schedule</a></li>
-                <li><a href="#faq-section">FAQ</a></li>
-                <li><a href="#format-section">Format</a></li>
-                <li><a href="#contact-section">Contact</a></li>
-                <li><a href="#signup-form">Sign Up</a></li>
+                <li><a href="#top-section">Back to Top</a></li>
+                <li><a href="#main">Story</a></li>
+                <li><a href="#extra-info">Extra Info</a></li>
             </ul>
         </nav>
 

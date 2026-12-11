@@ -9,20 +9,15 @@ function cleanAndCap (str){
 }
 
 // Assigning the variables with values used in the story
-const personName = cleanAndCap(words.get('person-name'));
-const adjective1 = cleanAndCap(words.get('adj-1'));
-const animal = cleanAndCap(words.get('animal'));
-const place = cleanAndCap(words.get('place'));
-const food = cleanAndCap(words.get('food'));
-const verb = cleanAndCap(words.get('verb'));
-const number = cleanAndCap(words.get('num-2'));
-const noun = cleanAndCap(words.get('noun-pl'));
+const personName = cleanAndCap(words.get('person-name-2'));
+const adjective1 = cleanAndCap(words.get('adj-2'));
+const food = cleanAndCap(words.get('food-2'));
+const verb = cleanAndCap(words.get('verb-2'));
 const color = cleanAndCap(words.get('color'));
 const emotion = cleanAndCap(words.get('emotion'));
 const bodyPart = cleanAndCap(words.get('body-part'));
-const adjective2 = cleanAndCap(words.get('adj-2'));
-const object = cleanAndCap(words.get('object'));
-const liquid = cleanAndCap(words.get('object'));
+const object = cleanAndCap(words.get('object-2'));
+const liquid = cleanAndCap(words.get('liquid'));
 
 // The string containing HTML and text which will populate the story.html page
 const story = `

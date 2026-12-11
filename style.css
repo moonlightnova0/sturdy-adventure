@@ -13,6 +13,10 @@ body {
   margin: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .navbar {
     list-style-type: none;
     display: flex;        
@@ -169,6 +173,12 @@ input[type="submit"] {
 
 input[type="submit"]:hover {
   cursor: pointer;
+}
+
+.dropdown-container {
+  display: flex;
+  justify-content: center;
+  column-gap: 25px;
 }
 
 /* table */
