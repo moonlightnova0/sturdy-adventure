@@ -18,7 +18,14 @@ const emotion = cleanAndCap(words.get('emotion'));
 const bodyPart = cleanAndCap(words.get('body-part'));
 const object = cleanAndCap(words.get('object-2'));
 const liquid = cleanAndCap(words.get('liquid'));
-const moneyText = cleanAndCap(words.get('money')) == 'on' ? 'There was also a $5 bill below the chest...' : '';
+console.log(words.get('money'));
+const moneyText = words.get('money') == 'on' ? 'There was also a $5 bill below the chest...' : '';
+
+// reject if the verb is invalid
+if (verb.slice(-3) != 'ing') {
+  window.location.replace('index.html');
+  alert(`The verb "${verb}" does not end with "ing". Please go back and enter a verb that ends with "ing".`);
+}
 
 // The string containing HTML and text which will populate the story.html page
 const story = `
@@ -52,7 +59,9 @@ const story = `
 
 <p>It read:</p>
 
-<p>"Congratulations! You have found the REAL treasure: friendship, adventure, and a lifetime supply of snacks!" <i>${moneyText}</i></p>
+<p>"Congratulations! You have found the REAL treasure: friendship, adventure, and a lifetime supply of snacks!"</p>
+
+<i>${moneyText}</i>
 
 <p>And so, the two friends returned home as heroes... and immediately started planning their next adventure.</p>
 
