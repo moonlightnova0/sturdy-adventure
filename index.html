@@ -67,58 +67,94 @@
 
             <!-- story 1 -->
             <form action="story.html" method="GET" id="form-1">
-                <label for="person-name">Name of Person</label>
-                <input type="text" id="person-name" placeholder="eg. John Smith" name="person-name" required><br />
+                <fieldset class="input-container">
+                    <legend>Fill in the blanks:</legend>
 
-                <label for="adj-1">Adjective</label>
-                <input type="text" id="adj-1" placeholder="adjective" name="adj-1" required><br />
+                    <div>
+                        <label for="person-name">Name of Person</label>
+                        <input type="text" id="person-name" placeholder="eg. John Smith" name="person-name" required><br />
+                    </div>
 
-                <label for="animal">Animal</label>
-                <input type="text" id="animal" placeholder="animal" name="animal" required><br />
+                    <div>
+                        <label for="adj-1">Adjective</label>
+                        <input type="text" id="adj-1" placeholder="adjective" name="adj-1" required><br />
+                    </div>
 
-                <label for="place">Place</label>
-                <input type="text" id="place" placeholder="place" name="place" required><br />
+                    <div>
+                        <label for="animal">Animal</label>
+                        <input type="text" id="animal" placeholder="animal" name="animal" required><br />
+                    </div>
 
-                <label for="food">Food</label>
-                <input type="text" id="food" placeholder="food" name="food" required><br />
+                    <div>
+                        <label for="place">Place</label>
+                        <input type="text" id="place" placeholder="place" name="place" required><br />
+                    </div>
 
-                <label for="verb">Verb</label>
-                <input type="text" id="verb" placeholder="verb (-ing)" name="verb" required><br />
+                    <div>
+                        <label for="food">Food</label>
+                        <input type="text" id="food" placeholder="food" name="food" required>
+                    </div>
 
-                <label for="silly-word">Silly Word</label>
-                <input type="text" id="silly-word" placeholder="silly word" name="silly-word" required><br />
+                    <div>
+                        <label for="verb">Verb</label>
+                        <input type="text" id="verb" placeholder="verb (-ing)" name="verb" required>
+                    </div>
 
-                <label for="num-2">Number</label>
-                <input type="text" id="num-2" value="14" name="num-2" required><br />
+                    <div>
+                        <label for="silly-word">Silly Word</label>
+                        <input type="text" id="silly-word" placeholder="silly word" name="silly-word" required>
+                    </div>
 
-                <label for="noun-pl">Noun</label>
-                <input type="text" id="noun-pl" placeholder="noun (pl)" name="noun-pl" required><br />
+                    <div>
+                        <label for="num-2">Number</label>
+                        <input type="text" id="num-2" value="14" name="num-2" required><br />
+                    </div>
 
-                <label for="object">Object</label>
-                <input type="text" id="object" placeholder="object" name="object" required><br />
+                    <div>
+                        <label for="noun-pl">Noun</label>
+                        <input type="text" id="noun-pl" placeholder="noun (pl)" name="noun-pl" required><br />
+                    </div>
+
+                    <div>
+                        <label for="object">Object</label>
+                        <input type="text" id="object" placeholder="object" name="object" required><br />
+                    </div>
+                </fieldset>
 
                 <input type="submit">
             </form>
 
             <!-- story 2 -->
             <form action="story2.html" method="GET" id="form-2">
-                <label for="person-name-2">Name of Person</label>
-                <input type="text" id="person-name-2" placeholder="eg. John Smith" name="person-name-2" required><br />
 
-                <label for="adj-2">Adjective</label>
-                <input type="text" id="adj-2" placeholder="adjective" name="adj-2" required><br />
+                <fieldset class="input-container">
+                    <legend>Fill in the blanks:</legend>
 
-                <label for="color">Colour</label>
-                <input type="color" id="color" placeholder="color" name="color" required><br />
-
-                <label for="food-2">Food</label>
-                <input type="text" id="food-2" placeholder="food" name="food-2" required><br />
-
-                <label for="object-2">Object</label>
-                <input type="text" id="object-2" placeholder="object-1" name="object-2" required><br />
-
-                <label for="verb-2">Verb</label>
-                <input type="text" id="verb-2" placeholder="verb (-ing)" name="verb-2" required><br />
+                    <div>
+                        <label for="person-name-2">Name of Person</label>
+                        <input type="text" id="person-name-2" placeholder="eg. John Smith" name="person-name-2" required><br />
+                    </div>
+                    <div>
+                        <label for="adj-2">Adjective</label>
+                        <input type="text" id="adj-2" placeholder="adjective" name="adj-2" required><br />
+                    </div>
+                    <div>
+                        <label for="color">Colour</label>
+                        <input type="color" id="color" placeholder="color" name="color" required><br />
+                    </div>
+                    <div>
+                        <label for="food-2">Food</label>
+                        <input type="text" id="food-2" placeholder="food" name="food-2" required><br />
+                    </div>
+                    <div>
+                        <label for="object-2">Object</label>
+                        <input type="text" id="object-2" placeholder="object-1" name="object-2" required><br />
+                    </div>
+                    <div>
+                        <label for="verb-2">Verb</label>
+                        <input type="text" id="verb-2" placeholder="verb (-ing)" name="verb-2" required><br />
+                    </div>
+                </fieldset>
 
                 <fieldset class="dropdown-container">
                     <div>
@@ -146,8 +182,12 @@
 
                 </fieldset>
 
-                <label><input type="radio" id="water-radio" name="liquid" value="water" checked>water</label>
-                <label><input type="radio" id="juice-radio" name="liquid" value="juice">juice</label>
+                <fieldset>
+                    <legend>Choose a liquid:</legend>
+
+                    <label><input type="radio" id="water-radio" name="liquid" value="water" checked>water</label>
+                    <label><input type="radio" id="juice-radio" name="liquid" value="juice">juice</label>
+                </fieldset>
 
                 <input type="submit">
             </form>

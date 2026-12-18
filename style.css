@@ -141,6 +141,7 @@ input[type="radio"] {
 
 form {
   display: none;
+  padding: 12px 10%;
 }
 
 form:target {
@@ -179,6 +180,12 @@ input[type="submit"]:hover {
   display: flex;
   justify-content: center;
   column-gap: 25px;
+}
+
+.input-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
+  column-gap: 16px; /* Space between columns */
 }
 
 /* table */

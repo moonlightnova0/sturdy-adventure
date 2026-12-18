@@ -20,6 +20,11 @@ const number = cleanAndCap(words.get('num-2'));
 const noun = cleanAndCap(words.get('noun-pl'));
 const object = cleanAndCap(words.get('object'));
 
+if (verb.slice(-3) != 'ing') {
+  window.location.replace('index.html');
+  alert(`The verb "${verb}" does not end with "ing". Please go back and enter a verb that ends with "ing".`);
+}
+
 // The string containing HTML and text which will populate the story.html page
 const story = `One day, <span class="word" title="id: person-name">${personName}</span> and their best friend were walking through a(n) <span class="word" title="id: adj-1">${adjective}</span> forest when they spotted a strange <span class="word" title="id: animal">${object}</span> sticking out of the ground.</p>
 
