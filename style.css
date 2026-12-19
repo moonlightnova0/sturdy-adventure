@@ -68,7 +68,6 @@ section {
 #main {
   background-color: var(--main-color);
   text-align: center;
-  height: 80vh;
   border-radius: 15px;
   overflow: auto;
   color: black;  
@@ -139,12 +138,12 @@ input[type="radio"] {
   text-decoration: underline;
 }
 
-form {
+.button-activated {
   display: none;
   padding: 12px 10%;
 }
 
-form:target {
+.button-activated:target {
   display: block;
 }
 

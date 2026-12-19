@@ -3,6 +3,5 @@ third cs10 project
 
 TODO:
 - add something in the third tab
-- unlink, change or delete original.html
-- title / subtitle
-- improve form layout?
+
+disclaimer: stories created by ai. all code by me still.
