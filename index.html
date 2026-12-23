@@ -9,7 +9,7 @@
     <title>Form a Story</title>
 
     <link rel="icon" type="image/png" href="favicon.png" />
-    <!-- <link rel="stylesheet" href="reset.css" /> -->
+    <link rel="stylesheet" href="reset1.css" />
     <link rel="stylesheet" href="style.css" />
         
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -59,15 +59,73 @@
             <hr />
             <div class="form-selector">
                 <p>
+                    <span><a href="#form-0">Original</a></span>
                     <span><a href="#form-1">Part 1</a></span>
                     <span><a href="#form-2">Part 2</a></span>
-                    <span><a href="#form-3">Bonus</a></span>
+                    <!-- <span><a href="#form-3">Bonus</a></span> -->
                 </p>
             </div>
 
+            <!-- original story -->
+            <form action="original-story.html" method="GET" id="form-0" class="button-activated">
+
+                <fieldset class="two-column">
+                    <div>
+                        <label for="animal-1">animal 1</label>
+                        <input type="text" id="animal-1" placeholder="animal 1" name="animal-1" required><br />
+
+                        <label for="animal-2">animal 2</label>
+                        <input type="text" id="animal-2" placeholder="animal 2" name="animal-2" required><br />
+
+                        <label for="animal-3">animal 3</label>
+                        <input type="text" id="animal-3" placeholder="animal 3" name="animal-3" required><br />
+                    </div>
+                 
+                    <div>
+                        <label for="verb-1">verb</label>
+                        <input type="text" id="verb-1" placeholder="verb (ends with -ing)" name="verb-1" required><br />
+                   
+                        <label for="num-1">number</label>
+                        <input type="number" id="num-1" value="676767" name="num-1" required><br />
+                    
+                        <label for="adj-1">adjective</label>
+                        <input type="text" id="adj-1" placeholder="adjective" name="adj-1" required><br />
+                    </div>
+                </fieldset>
+                
+                <fieldset class="two-column">
+                    <div>
+                        <label for="speed">relative speed:</label>
+                        <select id="speed" name="speed" required>
+                            <option>slower</option>
+                            <option>faster</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label><input type="radio" id="yes-radio" name="answer" value="Yes" checked>Yes</label>
+                        <label><input type="radio" id="no-radio" name="answer" value="No">No</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <div>
+                        <label for="quote">motivational quote:</label>
+                        <input type="text" id="quote" placeholder="quote" name="quote" required><br />
+                       
+                        <label for="message">motivational message:</label>
+                        <textarea id="message" name="message" placeholder="message" required></textarea>
+                    </div>
+                </fieldset>
+
+                <br />
+
+                <input type="submit">
+            </form>
+
             <!-- story 1 -->
             <form action="story.html" method="GET" id="form-1" class="button-activated">
-                <fieldset class="input-container">
+                <fieldset class="input-container 2-column">
                     <legend>Fill in the blanks:</legend>
 
                     <div>
@@ -127,7 +185,7 @@
             <!-- story 2 -->
             <form action="story2.html" method="GET" id="form-2" class="button-activated">
 
-                <fieldset class="input-container">
+                <fieldset class="input-container two-column">
                     <legend>Fill in the blanks:</legend>
 
                     <div>
@@ -195,11 +253,7 @@
 
                 <input type="submit">
             </form>
-
-            <!-- story 3: tbd -->
-            <section id="form-3" class="button-activated">
-                <marquee>coming soon!</marquee>
-            </section>
+            
         </section>
     </main>
 
@@ -257,7 +311,7 @@
         <section id="faq-section">
             <h2>FAQ</h2>
 
-            <div class="faq-container">
+            <div class="faq-container two-column">
                 <details>
                     <summary>How do I use this?</summary>
                     <ol>

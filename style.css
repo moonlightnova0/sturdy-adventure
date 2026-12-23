@@ -118,7 +118,7 @@ section {
 
 /* form */
 
-input[type="text"], input[type="number"] {
+input[type="text"], input[type="number"], select {
   min-height: 15px;
   border-radius: 5px;
   border:1px solid #cccccc;
@@ -181,7 +181,7 @@ input[type="submit"]:hover {
   column-gap: 25px;
 }
 
-.input-container {
+.two-column {
   display: grid;
   grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
   column-gap: 16px; /* Space between columns */
@@ -216,12 +216,6 @@ tfoot {
 }
 
 /* faq section */
-
-.faq-container {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
-  column-gap: 16px; /* Space between columns */
-}
 
 details {
   padding: 16px 0;

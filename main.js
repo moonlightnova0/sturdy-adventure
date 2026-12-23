@@ -3,75 +3,52 @@ const words = new URLSearchParams(window.location.search);
 
 // Cleans up and capitalizes the names of the animals
 function cleanAndCap (str){
-  if(!str) return null;
-  let temp = str.trim();
-  return temp[0].toUpperCase() + temp.substring(1);
+  if(!str) return null
+  let temp = str.trim()
+  return temp[0].toUpperCase() + temp.substring(1)
 }
 
 // Assigning the variables with values used in the story
-const personName = cleanAndCap(words.get('person-name'));
-const adjective = cleanAndCap(words.get('adj-1'));
-const animal = cleanAndCap(words.get('animal'));
-const place = cleanAndCap(words.get('place'));
-const food = cleanAndCap(words.get('food'));
-const verb = cleanAndCap(words.get('verb'));
-const sillyWord = cleanAndCap(words.get('silly-word'));
-const number = cleanAndCap(words.get('num-2'));
-const noun = cleanAndCap(words.get('noun-pl'));
-const object = cleanAndCap(words.get('object'));
+const firstAnimal= cleanAndCap(words.get('animal-1'));
+const secondAnimal = cleanAndCap(words.get('animal-2'));
 
-// reject if verb is invalid
-if (verb.slice(-3) != 'ing') {
-  window.location.replace('index.html');
-  alert(`The verb "${verb}" does not end with "ing". Please go back and enter a verb that ends with "ing".`);
-}
+const answer = cleanAndCap(words.get('answer'));
+const conjunction = answer === 'Yes' ? 'and' : 'but';
+
+const speed = words.get('speed');
+const adj1 = words.get('adj-1');
+
+const thirdAnimal = cleanAndCap(words.get('animal-3'));
+const quote = words.get('quote');
+
+const verb1 = words.get('verb-1');
+const num1 = words.get('num-1');
+const message = words.get('message');
 
 // The string containing HTML and text which will populate the story.html page
-const story = `One day, <span class="word" title="id: person-name">${personName}</span> and their best friend were walking through a(n) <span class="word" title="id: adj-1">${adjective}</span> forest when they spotted a strange <span class="word" title="id: animal">${object}</span> sticking out of the ground.</p>
+const story = `<p>A <span class="word" title="id: animal-1">${firstAnimal}</span> was making fun of the <span class="word" title="id: animal-2">${secondAnimal}</span> one day for being so slow.</p>
 
-<p>They dug it up and discovered an ancient treasure map!</p>
+<p>"Do you ever get anywhere?" he asked with a mocking laugh.</p>
 
-<p>The map showed a secret location near <span class="word" title="id: person-name">${place}</span>, guarded by a giant <span class="word" title="id: person-name">${animal}</span>.</p>
+<p>"<span class="word" title="id: answer">${answer}</span>," replied the <span class="word" title="id: animal-2">${secondAnimal}</span>, "${conjunction} I get there <span class="word" title="id: speed">${speed}</span> than you think. I'll run you a race and prove it."</p>
 
-<p>"Wow!" shouted <span class="word" title="id: person-name">${personName}</span>. "We have to find this treasure!"</p>
+<p>The <span class="word" title="id: animal-1">${firstAnimal}</span> was much <span class="word" title="id: adj-1">${adj1}</span> at the idea of running a race with the <span class="word" title="id: animal-2">${secondAnimal}</span>, but for the fun of the thing he agreed. So the <span class="word" title="id: animal-3">${thirdAnimal}</span>, who had consented to act as judge, marked the distance yelled, "<span class="word" title="id: quote">${quote}</span>".</p>
 
-<p>They packed some <span class="word" title="id: person-name">${food}</span>, grabbed their supplies, and started <span class="word" title="id: person-name">${verb}</span> toward the location.</p>
+<p>The <span class="word" title="id: animal-1">${firstAnimal}</span> was soon far out of sight, and to make the <span class="word" title="id: animal-2">${secondAnimal}</span> feel very deeply how ridiculous it was for him to try a race with a <span class="word" title="id: animal-1">${firstAnimal}</span>, he went off the course to practice <span class="word" title="id: verb-1">${verb1}</span> for <span class="word" title="id: num-1">${num1}</span> hours until the <span class="word" title="id: animal-2">${secondAnimal}</span> should catch up.</p>
 
-<p>Suddenly, a mysterious voice shouted, "<span class="word" title="id: person-name">${sillyWord}</span>!"</p>
-
-<p>They turned around and saw a strange creature holding a sign that said:</p>
-
-<p>"To find the treasure, you must collect <span class="word" title="id: person-name">${number}</span> <span class="word" title="id: person-name">${noun}</span>!"</p>
-
-<p>The friends looked at each other. Their adventure had officially begun!</p>`
+<p>The <span class="word" title="id: animal-2">${secondAnimal}</span> meanwhile kept going slowly but steadily, and, after a time, passed the place where the <span class="word" title="animal-1">${firstAnimal}</span> was <span class="word" title="id: verb-1">${verb1}</span>. The <span class="word" title="id: animal-1">${firstAnimal}</span> was so caught up in <span class="word" title="id: verb-1">${verb1}</span>; and when at last he did stop, the <span class="word" title="id: animal-2">${secondAnimal}</span> was near the goal. The <span class="word" title="id: animal-1">${firstAnimal}</span> now ran his swiftest, but he could not overtake the <span class="word" title="id: animal-2">${secondAnimal}</span> in time.</p>`;
 
 // Grabbing the title element
 const title = document.getElementById('title');
 // Populating the title element with text
-title.innerHTML = `The Mysterious Map`;
+title.innerHTML = `The <span class="word" title="id: animal-1">${firstAnimal}</span> And The  <span class="word" title="id: animal-2">${secondAnimal}</span>`;
 
 // Grabbing the story element
 const storyEl = document.getElementById('story');
 // Populating the story element with the value of the story variable
 storyEl.innerHTML = story;
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+// Grabbing the moral-message element
+const moralMessage = document.getElementById('moral-message');
+// Populating the moral-message element with text
+moralMessage.innerHTML = `<span class="italics" title="id: message">"${message}"</span>`;
